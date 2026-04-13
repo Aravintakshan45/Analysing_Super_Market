@@ -1,0 +1,2 @@
+product_id,total_units_sold,total_demand,stockout_days,service_level
+P0001,356814,416447,0,1.0
